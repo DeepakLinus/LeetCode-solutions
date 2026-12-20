@@ -1,2 +1,3 @@
-# LeetCode-solutions
-LeetCode Solutions in Python
+# LeetCode
+
+[LeetCode](https://leetcode.com/) Solutions in Python or SQL
